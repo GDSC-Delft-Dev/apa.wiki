@@ -1,6 +1,6 @@
 Computer vision is a field of artificial intelligence (AI) that focuses on enabling machines to interpret and analyse visual data from the world around them. In the context of precision agriculture, computer vision techniques are used to analyse and extract information from various types of data such as image or videos captured by a UAV. 
 
-Terrafarm uses computer vision to extract insights for the farmer about the crops and fields. Currently there are two instances where we use computer vision: *semantic segmentation* and *disease detection*.
+Terrafarm uses computer vision to extract insights for the farmer about the crops and fields. Currently, we use computer vision for health index calculation, *disease detection*, and *semantic segmentation* to identify **weed clusters**, **waterways**, and other issues.
 
 ## Semantic segmentation
 
